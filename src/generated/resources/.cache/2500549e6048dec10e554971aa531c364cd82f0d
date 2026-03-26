@@ -1,0 +1,11 @@
+// 1.20.1	2026-03-21T21:06:00.3727103	Block States: qitalisman
+83b2dc7cca48c9c40abd66dcebb102a4a3b6fa2b assets/qitalisman/blockstates/auxillary_altar.json
+8095edbc4baa6c0c611299c0a9868da3e0da8ccd assets/qitalisman/blockstates/core_altar.json
+f6a8251cd2303ce9b1b56bd7f04578799736da37 assets/qitalisman/blockstates/fuel_crucible.json
+f8c75f4cf30c76424bfd3c0f4af2ca42778bec80 assets/qitalisman/blockstates/qi_condenser.json
+b34ebfdf19e09cf6152664dc70be16f51dc62e9a assets/qitalisman/blockstates/refinement_cauldron.json
+8e0aceb569d690947730c229a7b6e170461416ee assets/qitalisman/blockstates/unformed_altar.json
+f1e61f0d1a82804e663a7c760a5155542f77d96f assets/qitalisman/models/item/fuel_crucible.json
+7d2c053fa754f798b79b6ff3e91f8c1948384230 assets/qitalisman/models/item/qi_condenser.json
+21465bcb7715a45339adf8f7510c988d553b28b5 assets/qitalisman/models/item/refinement_cauldron.json
+e82af4700558677ca66a7b27ad57d942aa8128ac assets/qitalisman/models/item/unformed_altar.json

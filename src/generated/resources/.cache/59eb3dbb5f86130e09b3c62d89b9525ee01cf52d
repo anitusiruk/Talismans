@@ -1,0 +1,7 @@
+// 1.20.1	2026-03-21T21:06:00.3677093	Loot Tables
+d2d6952c90e67a2519c2129291e08142c4e858cc data/qitalisman/loot_tables/blocks/auxillary_altar.json
+0fed9efa485f6662b18bec709eb254797b2726ac data/qitalisman/loot_tables/blocks/core_altar.json
+aae70cb5db813cd23c5c4a5cd1f9568901372890 data/qitalisman/loot_tables/blocks/fuel_crucible.json
+4806a9b2346630543c0c40e8b2c23ffafbd711c6 data/qitalisman/loot_tables/blocks/qi_condenser.json
+abbde72befc671bc1cca186baf3e8283c5403660 data/qitalisman/loot_tables/blocks/refinement_cauldron.json
+62f5987deb1899e77db8bda03204561c1988a6f9 data/qitalisman/loot_tables/blocks/unformed_altar.json

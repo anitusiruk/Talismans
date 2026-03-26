@@ -1,0 +1,13 @@
+{
+  "type": "qitalisman:refinement",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "minecraft:diamond"
+  },
+  "qi_cost": 500
+}
